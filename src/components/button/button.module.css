@@ -1,0 +1,86 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 10px 20px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.primary {
+  color: var(--color-surface);
+  background-color: var(--color-primary);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+}
+
+.outline {
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+.outline:hover:not(:disabled) {
+  border-color: var(--color-text);
+}
+
+.ghost {
+  padding-inline: var(--space-sm);
+  color: var(--color-muted);
+  background: none;
+}
+
+.ghost:hover:not(:disabled) {
+  color: var(--color-text);
+}
+
+.danger {
+  color: var(--color-surface);
+  background-color: var(--color-error);
+}
+
+.danger:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+/* Små tekst-knapper i tabeller: "Ret" og "Slet" */
+.small {
+  padding: 6px 10px;
+  font-size: 13px;
+  color: var(--color-text);
+  background: none;
+  border-radius: var(--radius-md);
+}
+
+.small:hover:not(:disabled) {
+  background-color: var(--color-bg);
+}
+
+.smallDanger {
+  composes: small;
+  color: var(--color-error);
+}
+
+.smallDanger:hover:not(:disabled) {
+  background-color: var(--color-error-soft);
+}

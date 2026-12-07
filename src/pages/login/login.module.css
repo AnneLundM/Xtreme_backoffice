@@ -1,0 +1,86 @@
+/* To kolonner: mørk intro til venstre, formular til højre. */
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48px;
+  color: var(--color-surface);
+  background-color: var(--color-sidebar);
+}
+
+.logo {
+  width: 150px;
+}
+
+.intro h1 {
+  max-width: 460px;
+  font-size: 56px;
+}
+
+.line {
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: var(--space-lg) 0;
+  background-color: var(--color-primary);
+}
+
+.intro p {
+  max-width: 400px;
+  color: var(--color-sidebar-text);
+}
+
+.footer {
+  font-size: 13px;
+}
+
+.formSide {
+  display: grid;
+  place-items: center;
+  padding: var(--space-xl);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.card h2 {
+  font-size: 40px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  color: var(--color-muted);
+}
+
+.back:hover {
+  color: var(--color-primary);
+}
+
+/* Smal skærm: introen skjules, så formularen får hele bredden. */
+@media (max-width: 800px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    display: none;
+  }
+}

@@ -1,0 +1,8 @@
+/* main.css samler alle GLOBALE styles ét sted.
+   Her hører kun ting til, der gælder for hele appen.
+   Komponenternes egne styles ligger i CSS modules ved siden af komponenten
+   (fx components/button/button.module.css). */
+@import "./base/variables.css";
+@import "./base/base.css";
+@import "./table.css"; /* fælles tabel til alle listesider: .table-card, .table osv. */
+@import "./toast.css"; /* tilpasser react-toastify til designet */

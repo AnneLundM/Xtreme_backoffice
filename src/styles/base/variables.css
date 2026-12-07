@@ -1,0 +1,44 @@
+/* Design tokens: farver, afstande og runde hjørner fra Figma.
+   I Figma hedder de fx color/primary - i CSS bliver det var(--color-primary).
+   Ændrer vi en farve her, ændres den i HELE backoffice. */
+:root {
+  /* Farver */
+  --color-primary: #f07232;
+  --color-primary-dark: #d35a1b;
+  --color-primary-soft: #fdebdd;
+  --color-black: #000000;
+  --color-sidebar: #111113;
+  --color-sidebar-hover: #1e1e22;
+  --color-sidebar-text: #a1a1aa;
+  --color-bg: #f4f4f5;
+  --color-surface: #ffffff;
+  --color-border: #e4e4e7;
+  --color-text: #18181b;
+  --color-muted: #71717a;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-error: #dc2626;
+  --color-error-soft: #fee2e2;
+  --color-warning: #b45309;
+  --color-warning-soft: #fef3c7;
+
+  /* Runde hjørner */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 50px;
+
+  /* Afstande */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Skrifttyper */
+  --font-heading: "Teko", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+
+  /* Mål */
+  --sidebar-width: 240px;
+}

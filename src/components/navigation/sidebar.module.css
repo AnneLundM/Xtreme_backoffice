@@ -1,0 +1,85 @@
+.sidebar {
+  position: sticky; /* bliver stående, når man scroller */
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: var(--space-lg) 0;
+  color: var(--color-sidebar-text);
+  background-color: var(--color-sidebar);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: 0 var(--space-lg) var(--space-lg);
+}
+
+.logo {
+  width: 110px;
+}
+
+.brandText {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.nav {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.section {
+  margin-bottom: var(--space-lg);
+}
+
+.section ul {
+  list-style: none;
+}
+
+.sectionTitle {
+  padding: 0 var(--space-lg) var(--space-sm);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #52525b;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px var(--space-lg);
+  border-left: 3px solid transparent;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.link:hover {
+  color: var(--color-surface);
+  background-color: var(--color-sidebar-hover);
+}
+
+.icon {
+  display: grid;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+/* Det aktive menupunkt: orange kant, mørkere baggrund og orange ikon */
+.active {
+  font-weight: 500;
+  color: var(--color-surface);
+  background-color: var(--color-sidebar-hover);
+  border-left-color: var(--color-primary);
+}
+
+.active .icon {
+  color: var(--color-primary);
+}

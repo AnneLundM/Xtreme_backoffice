@@ -1,0 +1,19 @@
+/* Fælles ikon-cirkel til EmptyState, ConfirmModal osv. */
+.icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  font-size: 26px;
+  border-radius: 50%;
+}
+
+.primary {
+  color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+}
+
+.danger {
+  color: var(--color-error);
+  background-color: var(--color-error-soft);
+}

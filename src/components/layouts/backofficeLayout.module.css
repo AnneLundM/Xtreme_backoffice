@@ -1,0 +1,19 @@
+/* CSS grid: fast bredde til sidebar, resten til indholdet. */
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  min-height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* undgår at brede tabeller skubber layoutet ud */
+}
+
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  padding: var(--space-xl);
+}
