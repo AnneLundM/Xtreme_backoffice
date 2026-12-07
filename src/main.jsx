@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 // Globale styles importeres ÉN gang her - så gælder de i hele appen.
 import "./index.css";
+import logo from '/logo.png'
 
 /* main.jsx - indgangen til hele appen.
 
@@ -12,5 +13,6 @@ import "./index.css";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <h1>Xtreme Fitness backoffice</h1>
+    <img src={logo} alt="logo"/>
   </StrictMode>,
 );
