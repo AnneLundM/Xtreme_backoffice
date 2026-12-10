@@ -11,7 +11,7 @@ import {
 
 export const Sidebar = () => {
   const links = [
-    { path: "/backoffice", label: "Oversigt", icon: <GridIcon /> },
+    { path: "/backoffice", label: "Oversigt", icon: <GridIcon  />, end: true },
     { path: "/backoffice/blogs", label: "Blogindlæg", icon: <FileIcon /> },
     { path: "/backoffice/messages", label: "Beskeder", icon: <MailIcon /> },
     { path: "/backoffice/reviews", label: "Udtalelser", icon: <StarIcon /> },
@@ -31,6 +31,7 @@ export const Sidebar = () => {
               <li key={link.path}>
                 <NavLink
                   to={link.path}
+                  end={link.end}
                   className={({ isActive }) =>
                     isActive ? `${styles.link} ${styles.active}` : styles.link
                   }>

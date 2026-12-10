@@ -16,21 +16,16 @@
    Globale klasser (styles/table.css): table-card, table, thumb, title, actions, clamp.
    Desuden: muted (grå tekst) og visually-hidden (tekst kun til skærmlæsere). */
 
-import { useFetch } from "../../hooks/useFetch";
+import { useLoaderData } from "react-router-dom";
 import styles from "../listPage.module.css";
 
 export const Blogs = () => {
-  const { data, error, loading } = useFetch('blogs');
-
-  if (loading) {
-    return <p>Loading</p>;
-  }
+  const blogs = useLoaderData();
 
   return (
     <section className={styles.toolbar}>
-      {error && <p>{error}</p>}
       <ul>
-        {data.map((blog) => (
+        {blogs.map((blog) => (
           <li key={blog._id}>{blog.title}</li>
         ))}
       </ul>

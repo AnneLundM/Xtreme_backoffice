@@ -21,6 +21,8 @@ import { BackofficeLayout } from "./components/layouts/BackofficeLayout";
 import { Blogs } from "./pages/blogs/Blogs";
 import { Reviews } from "./pages/reviews/Reviews";
 import { Overview } from "./pages/overview/Overview";
+import { blogsLoader } from "./loaders/DataLoaders";
+import { Error } from "./components/errorElement/Error";
 
 export const routes = createBrowserRouter([
   { path: "/login", element: <h1>Login</h1> },
@@ -32,9 +34,10 @@ export const routes = createBrowserRouter([
   {
     path: "/backoffice",
     element: <BackofficeLayout />,
+    hydrateFallbackElement: <p>Loader...</p>,
     children: [
       { index: true, element: <Overview /> },
-      { path: "blogs", element: <Blogs /> },
+      { path: "blogs", element: <Blogs />, loader: blogsLoader, errorElement: <Error/>},
       { path: "messages", element: <h1>Beskeder</h1> },
       { path: "users", element: <h1>Brugere</h1> },
       { path: "reviews", element: <Reviews /> },
