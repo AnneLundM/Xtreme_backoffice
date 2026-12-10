@@ -11,3 +11,7 @@
      import styles from "./overview.module.css";
    Klasser: stats, statCard, card, statIcon, statValue, statLink, columns, list
    Global klasse: muted (grå tekst). <h2> i .card og <li> i .list styles automatisk. */
+
+export const Overview = () => {
+  return <h1>Oversigt</h1>;
+};

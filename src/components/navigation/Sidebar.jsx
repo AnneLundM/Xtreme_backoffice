@@ -1,13 +1,47 @@
-/* Sidebar - den sorte menu til venstre.
+import { NavLink } from "react-router-dom";
+import styles from "./sidebar.module.css";
+import logo from "/logo.png";
+import {
+  FileIcon,
+  GridIcon,
+  MailIcon,
+  StarIcon,
+  UsersIcon,
+} from "../icon/icons";
 
-   Opgave (opgave 2.3 - sæt den ind på sin plads i BackofficeLayout med det samme):
-   - Logo øverst.
-   - Læg menupunkterne i et array ({ to, label, icon }) og lav dem med map().
-   - Brug NavLink, og giv det aktive punkt en anden klasse
-     (className={({ isActive }) => isActive ? `${styles.link} ${styles.active}` : styles.link}).
-   - Menupunkter: Oversigt, Blogs, Udtalelser, Beskeder, Brugere.
+export const Sidebar = () => {
+  const links = [
+    { path: "/backoffice", label: "Oversigt", icon: <GridIcon /> },
+    { path: "/backoffice/blogs", label: "Blogindlæg", icon: <FileIcon /> },
+    { path: "/backoffice/messages", label: "Beskeder", icon: <MailIcon /> },
+    { path: "/backoffice/reviews", label: "Udtalelser", icon: <StarIcon /> },
+    { path: "/backoffice/users", label: "Brugere", icon: <UsersIcon /> },
+  ];
 
-   Styling er klar i sidebar.module.css:
-     import styles from "./sidebar.module.css";
-   Klasser: sidebar, brand, logo, brandText, nav, section, sectionTitle, link, icon, active
-   <ul> inde i .section styles automatisk. */
+  return (
+    <div className={styles.sidebar}>
+      <section className={styles.section}>
+        <div className={styles.brand}>
+          <img src={logo} alt='logo' className={styles.logo} />
+          <p className={styles.brandText}>Backoffice</p>
+        </div>
+        <nav className={styles.nav}>
+          <ul>
+            {links.map((link) => (
+              <li key={link.path}>
+                <NavLink
+                  to={link.path}
+                  className={({ isActive }) =>
+                    isActive ? `${styles.link} ${styles.active}` : styles.link
+                  }>
+                  <span className={styles.icon}>{link.icon}</span>
+                  {link.label}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </section>
+    </div>
+  );
+};

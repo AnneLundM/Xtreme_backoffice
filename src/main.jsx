@@ -2,7 +2,8 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 // Globale styles importeres ÉN gang her - så gælder de i hele appen.
 import "./index.css";
-import logo from '/logo.png'
+import { RouterProvider} from "react-router-dom";
+import { routes } from "./Routes";
 
 /* main.jsx - indgangen til hele appen.
 
@@ -12,7 +13,6 @@ import logo from '/logo.png'
    - Importér "react-toastify/dist/ReactToastify.css", når I tager toasts i brug (opgave 5.7). */
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <h1>Xtreme Fitness backoffice</h1>
-    <img src={logo} alt="logo"/>
+    <RouterProvider router={routes}/>
   </StrictMode>,
 );

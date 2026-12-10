@@ -8,3 +8,12 @@
    - Importér dem andre steder fra denne fil, fx:
        import { InboxIcon } from "../icon/icons";
    - Fordel: Vil I skifte et ikon, retter I det kun her. */
+
+   export { CiGrid41 as GridIcon } from "react-icons/ci";
+   export { FaRegFileAlt as FileIcon } from "react-icons/fa";
+   export { CiMail as MailIcon } from "react-icons/ci";
+   export { CiStar as StarIcon } from "react-icons/ci";
+   export { LuUsers as UsersIcon } from "react-icons/lu";
+   export { CiCalendar as CalendarIcon } from "react-icons/ci";
+   export { CiCreditCard1 as CardIcon } from "react-icons/ci";
+   

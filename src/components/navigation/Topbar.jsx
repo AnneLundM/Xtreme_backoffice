@@ -8,3 +8,34 @@
      import styles from "./topbar.module.css";
    Klasser: topbar, crumbs, user, avatar, userText
    Global klasse: muted (grå tekst). <span> inde i .crumbs og .userText styles automatisk. */
+
+import { useLocation } from "react-router-dom";
+import styles from "./topbar.module.css";
+
+const pageNames = {
+  blogs: "Blogs",
+  messages: "Beskeder",
+  reviews: "Udtalelser",
+  users: "Brugere",
+  // ret, opret osv
+};
+
+export const Topbar = () => {
+  const { pathname } = useLocation();
+  console.log(pathname);
+
+  const crumbs = pathname
+    .split("/")
+    .filter((part) => pageNames[part]);
+
+  return (
+    <nav className={styles.topbar}>
+      <p className={styles.crumbs}>
+        Backoffice
+        {crumbs.map((part) => (
+          <span key={part}> / {pageNames[part]}</span>
+        ))}
+      </p>
+    </nav>
+  );
+};

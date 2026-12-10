@@ -12,3 +12,22 @@
    Styling er klar i backofficeLayout.module.css:
      import styles from "./backofficeLayout.module.css";
    Klasser: layout, main, content */
+
+import { Outlet } from "react-router-dom";
+import { Sidebar } from "../navigation/Sidebar";
+import { Topbar } from "../navigation/Topbar";
+import styles from "./backofficeLayout.module.css";
+
+export const BackofficeLayout = () => {
+  return (
+    <section className={styles.layout}>
+      <Sidebar />
+      <div className={styles.main}>
+        <Topbar />
+        <main className={styles.content}>
+          <Outlet />
+        </main>
+      </div>
+    </section>
+  );
+};

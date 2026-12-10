@@ -39,10 +39,10 @@ Design: se Figma-linket i [README.md](README.md).
 
 - [X] 1.1 Klon jeres repo, kør `npm install` og `npm run dev`. Siden viser "Xtreme Fitness backoffice".
 - [X] 1.2 Tilføj jeres underviser som collaborator på jeres repo på GitHub: **Settings** → **Collaborators** → **Add people** → skriv `AnneLundM` → **Add**.
-- [ ] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
-- [ ] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
-- [ ] 1.5 Første commit og push.
-- [ ] 1.6 Test API'et i Postman, før I koder mod det. Importér `[mcd]/postman/postman_collection.json` fra API-mappen.
+- [X] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
+- [X] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
+- [X] 1.5 Første commit og push.
+- [X] 1.6 Test API'et i Postman, før I koder mod det. Importér `[mcd]/postman/postman_collection.json` fra API-mappen.
   Prøv GET `/blogs`, GET `/blog/:id` (med et rigtigt og et forkert id) og POST `/auth/signin` (med rigtig og forkert adgangskode).
   Læg mærke til statuskoden (200, 400, 401, 404) og til `status`, `message` og `data` i svaret.
 
@@ -52,10 +52,10 @@ Byg udefra og ind: først adresserne, så rammen og til sidst det, der skal sidd
 Alt, I bygger, sætter I ind på sin rigtige plads med det samme, så I kan se det i browseren.
 De små komponenter bygger I først, når en side skal bruge dem.
 
-- [ ] 2.1 `Routes.jsx`: alle adresserne med tomme sider (bare en overskrift på hver). Erstat `<h1>` i `main.jsx` med jeres routing.
+- [X] 2.1 `Routes.jsx`: alle adresserne med tomme sider (bare en overskrift på hver). Erstat `<h1>` i `main.jsx` med jeres routing.
   Tjek, at fx `/backoffice/blogs` viser den rigtige overskrift.
   - [ ] Commit og push med en sigende besked
-- [ ] 2.2 `BackofficeLayout`: rammen (CSS grid) med en tom plads til Sidebar, en tom plads til Topbar og siden i midten (`{children}`).
+- [X] 2.2 `BackofficeLayout`: rammen (CSS grid) med en tom plads til Sidebar, en tom plads til Topbar og siden i midten (`{children}`).
   Pak hver backoffice-side ind i layoutet i jeres ruter, fx `<BackofficeLayout><Blogs /></BackofficeLayout>`.
   Nu står hver side i midten af rammen. Login og 404 ligger uden for layoutet.
   - [ ] Commit og push med en sigende besked
